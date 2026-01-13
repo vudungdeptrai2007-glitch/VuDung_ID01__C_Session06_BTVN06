@@ -1,0 +1,12 @@
+h2{
+    background-color: rgb(133, 221, 177);
+    color: rgb(10, 107, 54);
+    padding: 10px;
+}
+button{
+    background-color: rgb(10, 107, 54);
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+}

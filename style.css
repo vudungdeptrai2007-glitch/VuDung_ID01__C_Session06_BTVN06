@@ -1,0 +1,106 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f2fbfb;
+}
+
+/* Header */
+.header {
+    background-color: #c8f3ee;
+    text-align: center;
+    padding: 15px;
+    color: #0b6f6a;
+}
+
+/* Menu */
+.menu {
+    background-color: #e6f6f6;
+    text-align: center;
+    padding: 10px;
+}
+
+.menu a {
+    margin: 0 15px;
+    text-decoration: none;
+    color: #005f5a;
+    font-weight: bold;
+}
+
+/* Container */
+.container {
+    width: 80%;
+    margin: 40px auto;
+}
+
+/* Image placeholder */
+.image-box {
+    height: 300px;
+    border: 2px dashed #aaa;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 30px;
+    background: white;
+}
+
+/* Table */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+}
+
+th, td {
+    border: 1px solid #3b4a6b;
+    padding: 15px;
+}
+
+th {
+    background-color: #c7ebff;
+    color: #004f7c;
+}
+
+/* Form */
+.register-form {
+    width: 300px;
+    margin: auto;
+}
+
+.register-form label {
+    font-weight: bold;
+    display: block;
+    margin-top: 15px;
+}
+
+.register-form input,
+.register-form select,
+.register-form textarea {
+    width: 100%;
+    padding: 6px;
+    margin-top: 5px;
+}
+
+.register-form textarea {
+    height: 80px;
+}
+
+.register-form button {
+    margin-top: 15px;
+    width: 100%;
+    padding: 10px;
+    background-color: #0b8f88;
+    color: white;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* Footer */
+.footer {
+    background-color: #0b6f6a;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 40px;
+}
+
